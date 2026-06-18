@@ -22,6 +22,14 @@ const projects: Project[] = [
   },
   {
     id: 'proj-2',
+    title: 'Kova - Cross-Platform Desktop Productivity Suite',
+    description:
+      'A cross-platform desktop app that runs from the system tray and helps you manage clipboard history, monitor system resources, save window layouts as workspace profiles, and clean up disk space. Includes a Go backend for license management and a Next.js landing page.',
+    technologies: ['Rust', 'Tauri', 'Go', 'Svelte', 'Polar.sh'],
+    githubUrl: 'https://github.com/KovaIO'
+  },
+  {
+    id: 'proj-3',
     title: 'Pulse - Real-Time Event Fanout Engine',
     description:
       'Designed and implemented an event-driven WebSocket fanout system in Rust using bounded channels and topic-based routing with priority-aware delivery. Built a deterministic load simulator to validate backpressure handling, slow-consumer drop policies, and observability across 5k concurrent clients.',
@@ -29,7 +37,7 @@ const projects: Project[] = [
     githubUrl: 'https://github.com/Kevinrestrepoh/Pulse',
   },
   {
-    id: 'proj-3',
+    id: 'proj-4',
     title: 'API TUI Client',
     description:
       'Built a Go-based terminal UI (TUI) application for rapid API testing using the Bubble Tea framework. Designed a fast, keyboard-driven interface to send requests, inspect responses, and switch between endpoints directly from the terminal.',
