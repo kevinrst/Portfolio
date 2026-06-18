@@ -16,7 +16,7 @@ const experiences: Experience[] = [
     id: 'exp-1',
     title: 'Backend & DevOps Engineer',
     company: 'EcoDrive (ITM University)',
-    period: 'MAY 2025 - PRESENT',
+    period: 'MAY 2025 - MAY 2026',
     description: '',
     details: [
       'Led technical direction of a two-person engineering team, making independent architectural decisions across backend and infrastructure with minimal oversight.',
