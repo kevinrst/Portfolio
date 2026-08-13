@@ -18,7 +18,7 @@ const projects: Project[] = [
     description:
       'Developed a distributed fleet telemetry system using Rust, Go, and gRPC to support real-time streaming, command control, and metrics aggregation. Implemented realistic vehicle simulation and concurrency-safe async processing for fleet state classification and monitoring.',
     technologies: ['Rust', 'Go', 'gRPC', 'Distributed Systems'],
-    githubUrl: 'https://github.com/Kevinrestrepoh/Fleet_Management',
+    githubUrl: 'https://github.com/kevinrst/Fleet_Management',
   },
   {
     id: 'proj-2',
@@ -34,7 +34,7 @@ const projects: Project[] = [
     description:
       'Designed and implemented an event-driven WebSocket fanout system in Rust using bounded channels and topic-based routing with priority-aware delivery. Built a deterministic load simulator to validate backpressure handling, slow-consumer drop policies, and observability across 5k concurrent clients.',
     technologies: ['Rust', 'Tokio', 'Axum', 'WebSockets', 'Distributed Systems'],
-    githubUrl: 'https://github.com/Kevinrestrepoh/Pulse',
+    githubUrl: 'https://github.com/kevinrst/Pulse',
   },
   {
     id: 'proj-4',
@@ -42,7 +42,7 @@ const projects: Project[] = [
     description:
       'Built a Go-based terminal UI (TUI) application for rapid API testing using the Bubble Tea framework. Designed a fast, keyboard-driven interface to send requests, inspect responses, and switch between endpoints directly from the terminal.',
     technologies: ['Go', 'Bubble Tea', 'TUI'],
-    githubUrl: 'https://github.com/Kevinrestrepoh/Luma',
+    githubUrl: 'https://github.com/kevinrst/Luma',
   },
 ];
 

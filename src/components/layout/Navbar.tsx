@@ -61,7 +61,7 @@ export const Navbar: React.FC<NavbarProps> = ({ sections }) => {
         <div className="flex items-center gap-3 md:gap-4">
           {[
             { href: "mailto:kevinrestrepoh@gmail.com", icon: MdEmail, label: "Email" },
-            { href: "https://github.com/Kevinrestrepoh", icon: FaGithub, label: "GitHub" },
+            { href: "https://github.com/kevinrst", icon: FaGithub, label: "GitHub" },
             { href: "https://www.linkedin.com/in/kevinrh", icon: FaLinkedin, label: "LinkedIn" }
           ].map((item, index) => (
             <motion.a
