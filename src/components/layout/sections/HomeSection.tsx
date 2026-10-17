@@ -76,8 +76,8 @@ export const HomeSection: React.FC = () => {
             transition={{ duration: 0.6, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="text-base md:text-lg text-secondary leading-relaxed"
           >
-            I am a software developer based in Colombia. Fascinated by exploring
-            new things.
+            Software engineer focused on high-performance backend
+            development with Go and Rust, platform engineering, and SRE.
           </motion.p>
           
           <motion.div

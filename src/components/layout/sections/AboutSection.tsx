@@ -22,7 +22,7 @@ export const AboutSection: React.FC = () => {
           <ScrollReveal delay={0.2}>
             <div className="space-y-4 text-secondary leading-relaxed text-sm md:text-base">
               <p>
-              I am a Computer Science student at ITM University in Colombia, with a strong focus on backend engineering, distributed systems, and cloud-native technologies.
+              I am a Computer Science student at ITM University in Colombia, with a strong focus on high-performance backend development with Go and Rust, platform engineering, SRE, and cloud-native systems.
               </p>
               <p className="mb-2">Some technologies i have been working with:</p>
               <div className="grid grid-cols-2 gap-x-4 gap-y-1">
@@ -40,7 +40,7 @@ export const AboutSection: React.FC = () => {
                 ))}
               </div>
               <p className="mt-4">
-              Outside of coding, I enjoy exploring new technologies, watching videos about tech, and unwinding with anime and games.
+              Outside of coding, I’m into tech, video games, learning languages, and sports.
               </p>
             </div>
           </ScrollReveal>

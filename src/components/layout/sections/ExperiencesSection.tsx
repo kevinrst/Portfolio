@@ -14,17 +14,15 @@ type Experience = {
 const experiences: Experience[] = [
   {
     id: 'exp-1',
-    title: 'Backend & DevOps Engineer',
-    company: 'EcoDrive (ITM University)',
+    title: 'Software Engineer',
+    company: 'EcoDrive (Academic Project)',
     period: 'MAY 2025 - MAY 2026',
     description: '',
     details: [
-      'Led technical direction of a two-person engineering team, making independent architectural decisions across backend and infrastructure with minimal oversight.',
-      'Built the core REST API in Go from scratch, covering auth, data persistence, Redis caching, and metrics across 40+ endpoints — the backbone powering both the mobile app and operations dashboard.',
-      'Boosted real-time user capacity to 200+ concurrent connections and 1,000+ MQTT msgs/sec by implementing a WebSockets + MQTT architecture for live tracking, trip-state syncing, and proximity-based matching.',
-      'Architected Kubernetes infrastructure from scratch, designing networking, persistent storage, service deployment, and cluster components to support scalable backend and real-time services.',
+      'Built the core REST API in Go from scratch, covering auth, data persistence, Redis caching, and metrics across 40+ endpoints, powering both the mobile app and operations dashboard.',
+      'Boosted real-time user capacity to 200+ concurrent connections and 1,000+ MQTT msgs/sec by implementing a WebSockets + MQTT in Go architecture for live tracking, trip-state syncing, and proximity-based matching.',
+      'Architected Kubernetes k3s infrastructure from scratch on Ubuntu Server, designing networking, persistent storage, service deployment, and cluster components to support scalable backend and real-time services.',
       'Cut deployment time by 80% by designing and automating a GitOps pipeline with ArgoCD and fully automating CI/CD workflows, eliminating manual steps and enabling continuous delivery across all services.',
-      'Enforced production-grade reliability by configuring HPA autoscaling and resource quotas across k3s services, ensuring stable performance under variable load.',
     ],
   },
   {

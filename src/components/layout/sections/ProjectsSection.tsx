@@ -13,6 +13,14 @@ type Project = {
 
 const projects: Project[] = [
   {
+    id: 'proj-kubot',
+    title: 'kubot — Kubernetes Diagnostics',
+    description:
+      'Read-only Kubernetes diagnostics for humans and AI agents. A single static Go binary connects to the cluster, correlates API server state into graded findings, and exposes a versioned JSON contract for CI and MCP — no operator, webhook, or write privileges.',
+    technologies: ['Go', 'Kubernetes', 'MCP', 'SRE'],
+    githubUrl: 'https://github.com/kubotdev/kubot',
+  },
+  {
     id: 'proj-1',
     title: 'Fleet Management Telemetry Platform',
     description:
