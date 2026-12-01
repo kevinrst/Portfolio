@@ -18,7 +18,17 @@ const projects: Project[] = [
     description:
       'Read-only Kubernetes diagnostics for humans and AI agents. A single static Go binary connects to the cluster, correlates API server state into graded findings, and exposes a versioned JSON contract for CI and MCP — no operator, webhook, or write privileges.',
     technologies: ['Go', 'Kubernetes', 'MCP', 'SRE'],
+    previewUrl: 'https://kubotdev.vercel.app/#/kubot',
     githubUrl: 'https://github.com/kubotdev/kubot',
+  },
+  {
+    id: 'proj-kubox',
+    title: 'kubox — Disposable Kubernetes Environments',
+    description:
+      'Disposable Kubernetes environments for AI agents. A Go CLI deploys an app plus its in-cluster neighbors into a quota-bound, network-isolated namespace with a TTL, then runs k6 load tests and failure drills (dependency restart, scale-under-load, volume survival) that turn thresholds into a machine-readable pass/fail verification envelope — over CLI, MCP, or a composite GitHub Action.',
+    technologies: ['Go', 'Kubernetes', 'k6', 'MCP', 'CI/CD'],
+    previewUrl: 'https://kubotdev.vercel.app/#/kubox',
+    githubUrl: 'https://github.com/kubotdev/kubox',
   },
   {
     id: 'proj-1',
@@ -34,6 +44,7 @@ const projects: Project[] = [
     description:
       'A cross-platform desktop app that runs from the system tray and helps you manage clipboard history, monitor system resources, save window layouts as workspace profiles, and clean up disk space. Includes a Go backend for license management and a Next.js landing page.',
     technologies: ['Rust', 'Tauri', 'Go', 'Svelte', 'Polar.sh'],
+    previewUrl: 'https://appkova.com/',
     githubUrl: 'https://github.com/KovaIO'
   },
   {
