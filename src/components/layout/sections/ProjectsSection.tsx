@@ -13,6 +13,15 @@ type Project = {
 
 const projects: Project[] = [
   {
+    id: 'proj-2',
+    title: 'Kova - Cross-Platform Desktop Productivity Suite',
+    description:
+      'A cross-platform desktop app that runs from the system tray and helps you manage clipboard history, monitor system resources, save window layouts as workspace profiles, and clean up disk space. Includes a Go backend for license management and a Next.js landing page.',
+    technologies: ['Rust', 'Tauri', 'Go', 'Svelte', 'Polar.sh'],
+    previewUrl: 'https://appkova.com/',
+    githubUrl: 'https://github.com/KovaIO'
+  },
+  {
     id: 'proj-kubot',
     title: 'kubot — Kubernetes Diagnostics',
     description:
@@ -39,13 +48,12 @@ const projects: Project[] = [
     githubUrl: 'https://github.com/kevinrst/Fleet_Management',
   },
   {
-    id: 'proj-2',
-    title: 'Kova - Cross-Platform Desktop Productivity Suite',
+    id: 'proj-incident-reactor',
+    title: 'Incident Reactor - Failure Simulation & Observability Platform',
     description:
-      'A cross-platform desktop app that runs from the system tray and helps you manage clipboard history, monitor system resources, save window layouts as workspace profiles, and clean up disk space. Includes a Go backend for license management and a Next.js landing page.',
-    technologies: ['Rust', 'Tauri', 'Go', 'Svelte', 'Polar.sh'],
-    previewUrl: 'https://appkova.com/',
-    githubUrl: 'https://github.com/KovaIO'
+      'A cloud-native platform built to practice AWS and Terraform. Modular infrastructure (VPC, EKS, ECR, IAM/OIDC, EventBridge, SNS) provisioned with Terraform and remote state in S3, a hardened Kubernetes workload with Prometheus, Alertmanager, and Grafana observability, and a GitHub Actions pipeline that goes from git push to a running pod via OIDC — no static credentials anywhere.',
+    technologies: ['AWS', 'Terraform', 'EKS', 'Prometheus', 'GitHub Actions'],
+    githubUrl: 'https://github.com/kevinrst/Incident_Reactor',
   },
   {
     id: 'proj-3',
